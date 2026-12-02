@@ -1,0 +1,796 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>Yuki Jastip</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&display=swap"
+    >
+    
+</head>
+
+<body>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <header class="nav">
+        <div class="wrap">
+
+            <a class="logo" href="#home">
+                <i>雪</i>Yuki Titip
+            </a>
+
+            <button
+                class="burger"
+                id="burger"
+                aria-label="Buka menu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+            
+
+            <nav id="menu" aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="#home" data-p="home">Home</a></li>
+                    <li><a href="#catalog" data-p="catalog">Catalog</a></li>
+                    <li><a href="#request" data-p="request">Request Barang</a></li>
+                    <li><a href="#about" data-p="about">About</a></li>
+                    <li><a href="#contact" data-p="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+
+        <!-- ==================== HOME PAGE ==================== -->
+        <div class="page" id="home">
+
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="wrap">
+
+                    <div>
+                        <div class="stamp">
+                            正規<br>品
+                        </div>
+
+                        <h1>
+                            Barang favorit dari Jepang, sampai di depan pintumu.
+                        </h1>
+
+                        <p>
+                            Kami belanja langsung di Tokyo, Osaka, dan Kyoto.
+                            Dari skincare, snack, sampai merchandise anime,
+                            semua dibeli asli dan dikirim ke seluruh Indonesia.
+                        </p>
+
+                        <div class="row">
+                            <a class="btn" href="#catalog">Lihat catalog</a>
+                            <a class="btn ghost" href="#request">Request barang</a>
+                        </div>
+                    </div>
+
+                    <div class="vert" aria-hidden="true">
+                        お届けます
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- How It Works -->
+            <section class="s">
+                <div class="wrap">
+
+                    <h2>Cara kerja jastip</h2>
+
+                    <ol class="steps">
+
+                        <li>
+                            <b>Pilih atau request</b>
+                            <span>
+                                Ambil dari catalog, atau kirim link barang yang kamu cari.
+                            </span>
+                        </li>
+
+                        <li>
+                            <b>Kami beri estimasi</b>
+                            <span>
+                                Harga barang, fee jastip, dan ongkir dihitung jelas sebelum bayar.
+                            </span>
+                        </li>
+
+                        <li>
+                            <b>Kami belanja</b>
+                            <span>
+                                Barang dibeli di toko Jepang, lengkap dengan struk dan foto.
+                            </span>
+                        </li>
+
+                        <li>
+                            <b>Dikirim ke rumah</b>
+                            <span>
+                                Kirim lewat ekspedisi dengan nomor resi yang bisa dilacak.
+                            </span>
+                        </li>
+
+                    </ol>
+
+                </div>
+            </section>
+
+
+            <!-- Featured Products -->
+            <section class="s" style="padding-top: 0;">
+                <div class="wrap">
+
+                    <h2>Paling sering dipesan</h2>
+
+                    <div class="grid" id="featured"></div>
+
+                    <div class="row">
+                        <a class="btn" href="#catalog">Lihat semua barang</a>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+
+        <!-- ==================== CATALOG PAGE ==================== -->
+        <div class="page" id="catalog">
+
+            <section class="s">
+                <div class="wrap">
+
+                    <h1 style="font-size: 2.2rem;">Catalog</h1>
+
+                    <p style="color: var(--mute);">
+                        Harga sudah termasuk fee jastip, belum termasuk ongkir
+                        ke alamatmu. Kurs mengikuti hari pembelian.
+                    </p>
+
+                    <!-- Search and Category Filter -->
+                    <div class="tools">
+
+                        <input
+                            id="q"
+                            type="search"
+                            placeholder="Cari barang, misalnya matcha"
+                            aria-label="Cari barang"
+                        >
+
+                        <div
+                            id="chips"
+                            role="group"
+                            aria-label="Filter kategori"
+                            style="display: flex; gap: 8px; flex-wrap: wrap;"
+                        ></div>
+
+                    </div>
+
+                    <!-- Product List -->
+                    <div class="grid" id="list"></div>
+
+                    <p id="empty" class="note" hidden>
+                        Barang tidak ditemukan. Coba kata lain, atau
+                        <a href="#request">request barang ini</a> ke kami.
+                    </p>
+
+                </div>
+            </section>
+
+        </div>
+
+
+        <!-- ==================== REQUEST PAGE ==================== -->
+        <div class="page" id="request">
+
+            <section class="s">
+                <div class="wrap two">
+
+                    <div>
+
+                        <h1 style="font-size: 2.2rem;">Request barang</h1>
+
+                        <p>
+                            Tidak ada di catalog? Isi form ini. Kami cek
+                            ketersediaan dan balas dengan estimasi harga
+                            lewat WhatsApp.
+                        </p>
+
+                        <div class="note">
+
+                            <b>Yang bisa dijastipkan:</b>
+                            fashion, skincare, snack, figure dan merchandise,
+                            alat tulis, elektronik kecil, dan oleh-oleh khas daerah.
+
+                            <br><br>
+
+                            <b>Tidak bisa:</b>
+                            obat resep, cairan mudah terbakar, dan barang
+                            yang dilarang bea cukai Indonesia.
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Request Form -->
+                    <form class="panel" id="form" novalidate>
+
+                        <label for="nama">Nama</label>
+                        <input id="nama" autocomplete="name" required>
+
+                        <label for="wa">Nomor WhatsApp</label>
+                        <input
+                            id="wa"
+                            inputmode="tel"
+                            autocomplete="tel"
+                            placeholder="08xxxxxxxxxx"
+                            required
+                        >
+
+                        <label for="barang">Nama barang</label>
+                        <input id="barang" required>
+
+                        <label for="link">Link atau foto barang (opsional)</label>
+                        <input id="link" placeholder="https://…">
+
+                        <label for="jumlah">Jumlah</label>
+                        <input
+                            id="jumlah"
+                            type="number"
+                            min="1"
+                            value="1"
+                        >
+
+                        <label for="catatan">
+                            Catatan (ukuran, warna, varian)
+                        </label>
+
+                        <textarea id="catatan" rows="3"></textarea>
+
+                        <div class="err" id="err" role="alert"></div>
+
+                        <button
+                            class="btn"
+                            type="submit"
+                            style="width: 100%;"
+                        >
+                            Kirim request lewat WhatsApp
+                        </button>
+
+                    </form>
+
+                </div>
+            </section>
+
+        </div>
+
+
+        <!-- ==================== ABOUT PAGE ==================== -->
+        <div class="page" id="about">
+
+            <section class="s">
+                <div class="wrap" style="max-width: 760px;">
+
+                    <h1 style="font-size: 2.2rem;">
+                        Tentang Yuki Titip
+                    </h1>
+
+                    <p>
+                        Yuki Titip adalah jasa titip Jepang-Indonesia dengan mengambil nama salju dalam bahasa Jepang.
+                        Alasan kami membuat jastip ini adalah untuk menyediakan layanan Jasa untuk orang Indonesia yang memiliki Keinginan membeli barang dari Jepang namun tidak bisa ke Jepang sendiri.
+                        Kami berkomitmen membantu barang dari Jepang sampai ke rumahmu dengan selamat.
+                    </p>
+
+                    <p>
+                        Kami mulai dari kebutuhan sederhana. Banyak orang di
+                        Indonesia mencari barang Jepang yang asli, tetapi tidak
+                        tahu harus beli di mana atau takut tertipu. Kami belanja
+                        sendiri di toko resmi, kirim foto struk, dan jujur soal biaya.
+                    </p>
+
+
+                    <!-- Business Statistics -->
+                    <div class="stats">
+
+                        <div>
+                            <b>100%</b>
+                            barang asli
+                        </div>
+
+                        <div>
+                            <b>3 kota</b>
+                            Tokyo, Osaka, Kyoto
+                        </div>
+
+                        <div>
+                            <b>Tiap minggu</b>
+                            jadwal pengiriman
+                        </div>
+
+                    </div>
+
+
+                    <!-- Our Promise -->
+                    <h2>Janji kami</h2>
+
+                    <p>
+                        <b>Harga jelas.</b>
+                        Rincian barang, fee, dan ongkir dikirim sebelum kamu bayar.
+                        <br>
+
+                        <b>Ada bukti.</b>
+                        Struk dan foto barang kami kirim sebelum packing.
+                        <br>
+
+                        <b>Bisa dilacak.</b>
+                        Setiap paket punya nomor resi.
+                    </p>
+
+                    <div class="row">
+                        <a class="btn" href="#request">Mulai request</a>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+
+        <!-- ==================== CONTACT PAGE ==================== -->
+        <div class="page" id="contact">
+
+            <section class="s">
+                <div class="wrap two">
+
+                    <div>
+
+                        <h1 style="font-size: 2.2rem;">Contact</h1>
+
+                        <p>
+                            Balasan paling cepat lewat WhatsApp,
+                            biasanya dalam beberapa jam.
+                        </p>
+
+                        <p>
+                            <b>WhatsApp:</b>
+                            <a
+                                href="https://wa.me/6282137092275"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                +62821-3709-2275
+                            </a>
+
+                            <br>
+
+                            <b>Instagram:</b> @titipin.yuki
+
+                            <br>
+
+                            <b>Email:</b> Testing@yukititip.id
+
+                            <br>
+
+                            <b>Jam balas:</b>
+                            Senin sampai Sabtu, 09.00–20.00 WIB
+                        </p>
+
+                        <div class="row">
+                            <a
+                                class="btn"
+                                href="https://wa.me/6282137092275"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                Chat WhatsApp
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ -->
+                    <div>
+
+                        <h2>Pertanyaan umum</h2>
+
+                        <details>
+                            <summary>Berapa fee jastip?</summary>
+                            <p>
+                                Fee mulai 10% dari harga barang, dan sudah
+                                masuk ke harga di catalog.
+                            </p>
+                        </details>
+
+                        <details>
+                            <summary>Berapa lama barang sampai?</summary>
+                            <p>
+                                Biasanya 7 sampai 14 hari setelah barang dibeli,
+                                tergantung ekspedisi dan bea cukai.
+                            </p>
+                        </details>
+
+                        <details>
+                            <summary>Bagaimana cara bayar?</summary>
+                            <p>
+                                Transfer bank atau e-wallet. DP 50% saat pesan,
+                                pelunasan sebelum barang dikirim.
+                            </p>
+                        </details>
+
+                        <details>
+                            <summary>Bisa batal setelah pesan?</summary>
+                            <p>
+                                Bisa sebelum barang dibeli. Setelah dibeli,
+                                DP tidak dikembalikan kecuali barang rusak atau salah.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="wrap">
+
+            <div>
+                © 2026 Kaeru Titip
+            </div>
+
+            <div>
+                <a href="#home">Home</a>
+                <a href="#catalog">Catalog</a>
+                <a href="#request">Request</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+
+        // ==================== CONFIGURATION ====================
+
+        const WA = "6282137092275";
+
+        const P = [
+            { n: "Kit Kat Matcha Uji", c: "Snack", p: 89000, f: "Kyoto", Image: "asset/download.jpg" },
+            { n: "Hada Labo Gokujyun Lotion", c: "Skincare", p: 145000, f: "Tokyo", Image: "asset/images.jpg" },
+            { n: "Pocky Rasa Sakura (3 box)", c: "Snack", p: 75000, f: "Osaka", Image: "asset/images (1).jpg" },
+            { n: "Figure Anime Nendoroid", c: "Merchandise", p: 520000, f: "Akihabara", Image: "asset/images (2).jpg" },
+            { n: "Novel Inochi ni Kirawareteiru", c: "Buku", p: 165000, f: "Tokyo", Image: "asset/images (5).jpg"},
+            { n: "Uniqlo Heattech Inner", c: "Fashion", p: 215000, f: "Tokyo", Image: "asset/images (4).jpg"},
+        ];
+
+        const pages = ["home", "catalog", "request", "about", "contact"];
+
+        let cat = "Semua";
+
+
+        // ==================== HELPER FUNCTIONS ====================
+
+        // Format harga
+        function rp(n) {
+            return "Rp" + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        }
+
+
+        // Generate product card
+        
+// Generate product card
+function card(x, i) {
+    return `
+        <article class="card">
+
+            <div class="pic">
+                <img
+                    src="${x.Image}"
+                    alt="${x.n}"
+                    class="product-image"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="b">
+
+                <small>${x.c} · dibeli di ${x.f}</small>
+
+                <h3 style="margin: 0;">
+                    ${x.n}
+                </h3>
+
+                <div class="price">
+                    ${rp(x.p)}
+                </div>
+
+                <button class="btn" data-i="${i}">
+                    Pesan barang ini
+                </button>
+
+            </div>
+
+        </article>
+    `;
+}
+
+
+
+        // ==================== CATALOG ====================
+
+        // Render product list
+        function renderList() {
+
+            const q = document.getElementById("q").value.toLowerCase();
+
+            let html = "";
+            let count = 0;
+
+            P.forEach(function (x, i) {
+
+                const categoryMatch = cat === "Semua" || x.c === cat;
+                const searchMatch = x.n.toLowerCase().includes(q);
+
+                if (categoryMatch && searchMatch) {
+                    html += card(x, i);
+                    count++;
+                }
+
+            });
+
+            document.getElementById("list").innerHTML = html;
+
+            document.getElementById("empty").hidden = count > 0;
+        }
+
+
+        // Render category filters
+        function renderChips() {
+
+            const categories = [
+                "Semua",
+                ...new Set(P.map(function (x) {
+                    return x.c;
+                }))
+            ];
+
+            document.getElementById("chips").innerHTML = categories.map(function (c) {
+
+                return `
+                    <button
+                        class="chip"
+                        aria-pressed="${c === cat}"
+                    >
+                        ${c}
+                    </button>
+                `;
+
+            }).join("");
+
+        }
+
+
+        // Category filter event
+        document.getElementById("chips").addEventListener("click", function (e) {
+
+            if (e.target.classList.contains("chip")) {
+
+                cat = e.target.textContent.trim();
+
+                renderChips();
+                renderList();
+
+            }
+
+        });
+
+
+        // Search event
+        document.getElementById("q").addEventListener("input", renderList);
+
+
+        // Featured products
+        document.getElementById("featured").innerHTML = [0, 1, 3]
+            .map(function (i) {
+                return card(P[i], i);
+            })
+            .join("");
+
+
+        // ==================== PRODUCT ORDER ====================
+
+        document.addEventListener("click", function (e) {
+
+            const button = e.target.closest("button[data-i]");
+
+            if (!button) return;
+
+            const product = P[button.dataset.i];
+
+            document.getElementById("barang").value = product.n;
+
+            document.getElementById("catatan").value =
+                "Dari catalog, harga " + rp(product.p);
+
+            location.hash = "request";
+
+        });
+
+
+        // ==================== REQUEST FORM ====================
+
+        document.getElementById("form").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            const getValue = function (id) {
+                return document.getElementById(id).value.trim();
+            };
+
+            const error = document.getElementById("err");
+
+            const nama = getValue("nama");
+            const wa = getValue("wa");
+            const barang = getValue("barang");
+            const jumlah = getValue("jumlah");
+            const link = getValue("link");
+            const catatan = getValue("catatan");
+
+
+            // Required field validation
+            if (!nama || !wa || !barang) {
+
+                error.textContent =
+                    "Isi nama, nomor WhatsApp, dan nama barang dulu.";
+
+                return;
+            }
+
+
+            // WhatsApp number validation
+            if (!/^[0-9+\s-]{8,}$/.test(wa)) {
+
+                error.textContent =
+                    "Nomor WhatsApp belum benar. Contoh: 081234567890.";
+
+                return;
+            }
+
+
+            // Clear error message
+            error.textContent = "";
+
+
+            // Create WhatsApp message
+            const message = [
+                "Halo Kaeru Titip, saya mau request barang.",
+                "Nama: " + nama,
+                "WhatsApp: " + wa,
+                "Barang: " + barang,
+                "Jumlah: " + jumlah,
+                link ? "Link: " + link : "",
+                catatan ? "Catatan: " + catatan : ""
+            ].filter(Boolean).join("\n");
+
+
+            // Open WhatsApp
+            window.open(
+                "https://wa.me/" + WA + "?text=" + encodeURIComponent(message),
+                "_blank",
+                "noopener"
+            );
+
+        });
+
+
+        // ==================== PAGE NAVIGATION ====================
+
+        function route() {
+
+            let h = location.hash.replace("#", "");
+
+            if (!pages.includes(h)) {
+                h = "home";
+            }
+
+
+            // Show selected page
+            pages.forEach(function (p) {
+
+                document.getElementById(p)
+                    .classList.toggle("show", p === h);
+
+            });
+
+
+            // Update active navigation
+            document.querySelectorAll("nav a").forEach(function (a) {
+
+                const active = a.dataset.p === h;
+
+                a.classList.toggle("on", active);
+
+                a.setAttribute(
+                    "aria-current",
+                    active ? "page" : "false"
+                );
+
+            });
+
+
+            // Close mobile menu
+            document.getElementById("menu").classList.remove("open");
+
+            document.getElementById("burger")
+                .setAttribute("aria-expanded", "false");
+
+
+            // Update page title
+            document.title =
+                (h === "home"
+                    ? ""
+                    : h.charAt(0).toUpperCase() + h.slice(1) + " – "
+                ) + "Kaeru Titip";
+
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+
+        }
+
+
+        // ==================== MOBILE MENU ====================
+
+        document.getElementById("burger").addEventListener("click", function () {
+
+            const isOpen = document.getElementById("menu")
+                .classList.toggle("open");
+
+            this.setAttribute("aria-expanded", isOpen);
+
+        });
+
+
+        // ==================== EVENT LISTENERS ====================
+
+        window.addEventListener("hashchange", route);
+
+
+        // ==================== INITIALIZATION ====================
+
+        renderChips();
+        renderList();
+        route();
+
+    </script>
+
+</body>
+</html>
